@@ -1,0 +1,88 @@
+
+.counterContainer {
+    padding: 35px 5px;
+    border-radius: 10px;
+    background-color: var(--accent-bg);
+    border: 5px solid transparent;
+    margin-top: 300px;
+    position: relative;
+    margin-left: 50%;
+    transform: translateX(-50%);
+}
+
+.statut {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    padding: 4px 10px;
+    border-radius: 20px;
+}
+
+.statutColorGreen {
+    color: #fff;
+    background-color: #008000;
+}
+
+.statutColorRed {
+    color: #fff;
+    background-color: #ff0000;
+}
+
+.title{
+    font-size: 40px;
+    color: #fff;
+    background-color: indigo;
+    border-radius: 5px;
+    padding: 10px 40px;
+    width: 200px;
+    margin: 0 auto;
+    
+}
+
+.count{
+    font-size: 30px;
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 5px 10px;
+    margin-top: 20px;
+    position: relative;
+    top: 20px;
+}
+
+.countColorGreen {
+    color: green;
+}
+
+.countColorRed {
+    color: red;
+}
+
+.button.buttonColorRed {
+    background-color: red;
+}
+
+.button.buttonColorGreen {
+    background-color: green;
+}
+
+.button{
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 0.8rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    text-transform: uppercase;
+    margin-top: 50px;
+}
+
+.buttonColorReset {
+    color: #fff;
+    background-color: #ccc;
+    margin-left: 10px;
+}
+
+
